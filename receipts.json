@@ -1,0 +1,85 @@
+{
+  "submitter": "0x9bf603F81Fc2FFd40d6F26D7613ccbC9ee09CeCD",
+  "node": "https://devnode.telegraphprotocol.com",
+  "chain_id": 11155111,
+  "uploads": {
+    "LANGUAGE_TRANSLATION_GENERAL": {
+      "http": 200,
+      "body_sha256": "c52efcce9f2368d9a483f8820383bdb33f904d231941c2301942c98f44431e58",
+      "response": {
+        "intent_id": "LANGUAGE_TRANSLATION_GENERAL",
+        "submitter": "0x9bf603f81fc2ffd40d6f26d7613ccbc9ee09cecd",
+        "signed": true,
+        "received": 20,
+        "accepted": 20,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 20,
+        "state_counts": {
+          "admitted": 20,
+          "eligible": 338,
+          "quarantine": 155
+        }
+      }
+    },
+    "QUESTION_ANSWERING_GENERAL": {
+      "http": 200,
+      "body_sha256": "5e2435e5d2eefbf346cac011132543e4e1b083b998ef6c9be1f3421129b2c766",
+      "response": {
+        "intent_id": "QUESTION_ANSWERING_GENERAL",
+        "submitter": "0x9bf603f81fc2ffd40d6f26d7613ccbc9ee09cecd",
+        "signed": true,
+        "received": 20,
+        "accepted": 20,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 20,
+        "state_counts": {
+          "admitted": 20,
+          "eligible": 922,
+          "quarantine": 159,
+          "rejected": 13,
+          "superseded": 1
+        }
+      }
+    },
+    "TEXT_SUMMARIZATION_GENERAL": {
+      "http": 200,
+      "body_sha256": "90340ad0667ff957e48e570651894f753fe58b795ba309d485f30407eceac663",
+      "response": {
+        "intent_id": "TEXT_SUMMARIZATION_GENERAL",
+        "submitter": "0x9bf603f81fc2ffd40d6f26d7613ccbc9ee09cecd",
+        "signed": true,
+        "received": 15,
+        "accepted": 15,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 15,
+        "state_counts": {
+          "admitted": 15,
+          "eligible": 199,
+          "quarantine": 24
+        }
+      }
+    },
+    "TASK_EXECUTION_QUALITY_GENERAL": {
+      "http": 200,
+      "body_sha256": "1650b2ed4eb8ad678c4a8b75fbbacf61b7feef6eca83851c2b0498be60500258",
+      "response": {
+        "intent_id": "TASK_EXECUTION_QUALITY_GENERAL",
+        "submitter": "0x9bf603f81fc2ffd40d6f26d7613ccbc9ee09cecd",
+        "signed": true,
+        "received": 15,
+        "accepted": 15,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 15,
+        "state_counts": {
+          "admitted": 15,
+          "eligible": 461,
+          "rejected": 57
+        }
+      }
+    }
+  }
+}
